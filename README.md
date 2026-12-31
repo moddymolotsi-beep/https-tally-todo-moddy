@@ -12,6 +12,11 @@ A to-do app with accounts: create, rename and delete lists; add, edit, tick off 
 4. `cp config.example.js config.js` and fill in the project URL and publishable key.
 5. `python3 -m http.server 8000`, then open http://localhost:8000
 
+**Test account for the judges**
+Email: judge@example.com
+Password: Tally-Judge-2026!
+It has one list, "Launch day", with two done and two open items.
+
 ## Deploy
 Drag this folder (including `config.js`) onto https://app.netlify.com/drop, and claim the site so it stays up.
 
